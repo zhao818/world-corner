@@ -1,0 +1,4 @@
+# 敏感信息
+.env
+__pycache__/
+*.pyc
