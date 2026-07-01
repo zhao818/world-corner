@@ -1,0 +1,5 @@
+crewai>=1.14.3
+openai>=2.33.0
+python-dotenv>=1.2.2
+PySocks>=1.7.1
+requests>=2.33.1
